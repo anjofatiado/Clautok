@@ -1,0 +1,12 @@
+{
+  "name": "clautok",
+  "version": "3.0.0",
+  "description": "Faca o Claude assistir de verdade a qualquer video: YouTube, TikTok, gravacao de tela ou arquivo local. Baixa, extrai frames e transcreve (legendas ou Whisper).",
+  "author": {
+    "name": "ClauTok"
+  },
+  "commands": "./commands",
+  "skills": "./skills",
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json"
+}
