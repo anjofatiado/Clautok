@@ -1,0 +1,17 @@
+{
+  "name": "clautok",
+  "version": "3.0.0",
+  "description": "ClauTok - Claude assiste video  (YouTube, TikTok, gravacao, arquivo local).",
+  "skills": [
+    "./skills/clautok"
+  ],
+  "extensions": {
+    "com.openai": {
+      "skills": [
+        "./skills/clautok"
+      ]
+    }
+  }
+}   }
+  }
+}
