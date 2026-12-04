@@ -1,0 +1,17 @@
+{
+  "description": "Detecta video no prompt",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/detect-video.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
